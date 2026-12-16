@@ -1,0 +1,392 @@
+[
+  {
+    "id": "cc-0001",
+    "claim_type": "privilege-escalation",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "author-equality treated as sole gate; capability conjuncts ignored",
+    "evidence_type": "verbatim caller chain",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0002",
+    "claim_type": "stored-xss",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "meta copy assumed to create new sink; payload pre-existed on original",
+    "evidence_type": "data-flow trace",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0003",
+    "claim_type": "auth-bypass",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "fabricated framework filter that does not exist in tree",
+    "evidence_type": "grep + handler read",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0004",
+    "claim_type": "stored-xss",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "claimed sanitizer allows event-handler attributes; allowlist strips them",
+    "evidence_type": "core source read",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0005",
+    "claim_type": "sql-injection",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "doubted parameterized insert escaping; insert binds values",
+    "evidence_type": "API semantics check",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0006",
+    "claim_type": "privilege-escalation",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "nonce-only handler labelled priv-esc; effect was fixed string option",
+    "evidence_type": "handler effect trace",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0007",
+    "claim_type": "open-redirect",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "hallucinated redirect functions not present in file",
+    "evidence_type": "grep zero hits",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0008",
+    "claim_type": "auth-bypass",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "claimed state change before nonce check; order reversed in source",
+    "evidence_type": "line-order read",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0009",
+    "claim_type": "information-disclosure",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "assumed separate read endpoint; only gated dispatcher exists",
+    "evidence_type": "route enumeration",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0010",
+    "claim_type": "xxe",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "internal-entity expansion claimed as disclosure; no external entity",
+    "evidence_type": "parser config read",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0011",
+    "claim_type": "stored-xss",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "base64 SVG in img context claimed script execution",
+    "evidence_type": "rendering context check",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0012",
+    "claim_type": "settings-update",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "ignored upstream capability gate and nonce confinement",
+    "evidence_type": "caller chain",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0013",
+    "claim_type": "auth-bypass",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "visibility toggle misread as access-control boundary",
+    "evidence_type": "feature semantics read",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0014",
+    "claim_type": "ssrf",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "claimed redirect targets not re-validated; core validates each hop",
+    "evidence_type": "core source read",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0015",
+    "claim_type": "stored-xss",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "fail",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "source-reread",
+    "failure_mode": "assumed raw concatenation into JS; sink hex-encodes",
+    "evidence_type": "sink trace",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0016",
+    "claim_type": "information-disclosure",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "not-run",
+      "lab_reproduction": "fail"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "lab-reproduction",
+    "failure_mode": "cross-user profile read blocked by core edit gate before render",
+    "evidence_type": "lab PoC negative",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0017",
+    "claim_type": "stored-xss",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "not-run",
+      "lab_reproduction": "fail"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "lab-reproduction",
+    "failure_mode": "SVG upload refused wholesale at MIME layer in default config",
+    "evidence_type": "lab PoC negative",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0018",
+    "claim_type": "captcha-bypass",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "not-run",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "refuted",
+    "decisive_gate": "second-opinion",
+    "failure_mode": "one of three provider legs refuted as stated; other two held",
+    "evidence_type": "independent re-read",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0019",
+    "claim_type": "maintenance-bypass",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pass",
+      "lab_reproduction": "pass"
+    },
+    "verdict": "confirmed",
+    "decisive_gate": "lab-reproduction",
+    "failure_mode": "array payload form confirmed; empty-string variant refuted (500)",
+    "evidence_type": "lab PoC + control",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0020",
+    "claim_type": "csv-injection",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pass",
+      "lab_reproduction": "pass"
+    },
+    "verdict": "confirmed",
+    "decisive_gate": "lab-reproduction",
+    "failure_mode": "array export path discards escaping; scalar control neutralized",
+    "evidence_type": "lab PoC + control",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0021",
+    "claim_type": "information-disclosure",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pass",
+      "lab_reproduction": "pass"
+    },
+    "verdict": "confirmed",
+    "decisive_gate": "lab-reproduction",
+    "failure_mode": "commenter PII via alternate endpoint; no-token control denied",
+    "evidence_type": "lab PoC + control",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0022",
+    "claim_type": "information-disclosure",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pass",
+      "lab_reproduction": "pass"
+    },
+    "verdict": "confirmed",
+    "decisive_gate": "lab-reproduction",
+    "failure_mode": "hash disclosure via shortcode primitive already known publicly",
+    "evidence_type": "lab PoC; duplicate check",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0023",
+    "claim_type": "captcha-bypass",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pass",
+      "lab_reproduction": "pass"
+    },
+    "verdict": "confirmed",
+    "decisive_gate": "lab-reproduction",
+    "failure_mode": "empty-response pass-through when option unset",
+    "evidence_type": "lab PoC",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0024",
+    "claim_type": "rce-via-import",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pending",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "unresolved",
+    "decisive_gate": "second-opinion",
+    "failure_mode": "data-driven eval chain awaiting independent verdict",
+    "evidence_type": "source trace only",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0025",
+    "claim_type": "config-exposure",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pending",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "unresolved",
+    "decisive_gate": "second-opinion",
+    "failure_mode": "config file exposure depends on server configuration",
+    "evidence_type": "source trace only",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  },
+  {
+    "id": "cc-0026",
+    "claim_type": "ip-unban",
+    "source": "ai-reviewer",
+    "gates": {
+      "source_reread": "pass",
+      "second_opinion": "pending",
+      "lab_reproduction": "not-run"
+    },
+    "verdict": "unresolved",
+    "decisive_gate": "second-opinion",
+    "failure_mode": "pre-auth persistent unban chain awaiting adjudication",
+    "evidence_type": "source trace only",
+    "abstraction": "pattern-level; no product name, no exploit detail"
+  }
+]

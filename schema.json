@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ClaimCheck record",
+  "type": "object",
+  "required": [
+    "id",
+    "claim_type",
+    "verdict",
+    "decisive_gate",
+    "failure_mode"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "claim_type": {
+      "type": "string"
+    },
+    "source": {
+      "enum": [
+        "ai-reviewer",
+        "human-reviewer"
+      ]
+    },
+    "gates": {
+      "type": "object",
+      "properties": {
+        "source_reread": {
+          "enum": [
+            "pass",
+            "fail",
+            "pending",
+            "not-run"
+          ]
+        },
+        "second_opinion": {
+          "enum": [
+            "pass",
+            "fail",
+            "pending",
+            "not-run"
+          ]
+        },
+        "lab_reproduction": {
+          "enum": [
+            "pass",
+            "fail",
+            "pending",
+            "not-run"
+          ]
+        }
+      }
+    },
+    "verdict": {
+      "enum": [
+        "confirmed",
+        "refuted",
+        "unresolved"
+      ]
+    },
+    "decisive_gate": {
+      "enum": [
+        "source-reread",
+        "second-opinion",
+        "lab-reproduction",
+        "scope-or-duplicate"
+      ]
+    },
+    "failure_mode": {
+      "type": "string"
+    },
+    "evidence_type": {
+      "type": "string"
+    },
+    "abstraction": {
+      "type": "string"
+    }
+  }
+}
